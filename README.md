@@ -14,7 +14,7 @@ I build web applications, custom WordPress products, and tools that make the web
 
 An open-source accessibility toolkit for WordPress, designed to improve how people read, navigate, and interact with websites.
 
-`V1 · Published`  `V2 · Prerelease`
+`V1 · Published`  `V2 · In development`
 
 [WordPress plugin](https://wordpress.org/plugins/meacodes-accessibility-tools/) · [Interactive demo](https://mehdimansouri.dev/#preview)
 

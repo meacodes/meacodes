@@ -22,7 +22,7 @@ An open-source accessibility toolkit for WordPress, designed to improve how peop
 
 | Project | Focus | Status |
 | :--- | :--- | :--- |
-| Meacodes 2.0 | Modular accessibility architecture | Prerelease |
+| Meacodes Accessibility Tools 2 | Modular accessibility architecture | In development |
 | Trading OS | Trading journal & market analysis | In development |
 | [Modern Artist Profiles](https://github.com/meacodes/Modern-Artist-Profiles) | WooCommerce artist portfolios | Early development |
 
